@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "32k Sword + Infinite Durability BP",
+    "description": "Behavior pack: 16392 damage sword with infinite durability. Looting logic removed.",
+    "uuid": "1baf1f71-0c8d-4cba-9eca-a18364a37fa3",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "023d6ea4-1fd5-4f7c-8400-f9c70857ee4a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "89079fac-f174-438a-92a8-b88a3314479c",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.7.0"
+    },
+    {
+      "uuid": "57d90d6f-06ee-4549-9b17-700b14743474",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

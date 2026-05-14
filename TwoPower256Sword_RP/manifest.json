@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "32k Sword + Infinite Durability RP",
+    "description": "Resource pack: icon and language for the 32k Sword.",
+    "uuid": "57d90d6f-06ee-4549-9b17-700b14743474",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "3867ab1a-c670-4234-a943-90f067e2bc18",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

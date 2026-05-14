@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "two_power_256_sword_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "two_power_256_sword": {
+      "textures": "textures/items/two_power_256_sword"
+    }
+  }
+}
